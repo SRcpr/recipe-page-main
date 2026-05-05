@@ -35,21 +35,25 @@ body {
   font-family: "Outfit", sans-serif;
   font-size: 16px; /* [Style Guide Requirement] */
   line-height: 1.5;
-  /* background-color: var(--Stone-100); */
+  background-color: var(--Stone-100);
   color: var(--Stone-600);
 }
 
 header{
-    width: 400px;
+    width: 420px;
+    padding:16px;
 }
 .header__image{
     width: 100%;
 }
 /* 2. Layout & Typography */
+main{
+    padding:16px;
+}
 .max-width {
-  max-width: 400px; /* Typical desktop width for this challenge */
-  margin: 0 auto;
-  background-color: var(--White);
+    max-width: 420px; /* Typical desktop width for this challenge */
+    margin: 0 auto;
+    background-color: var(--White);
 }
 
 .recipe__title {
